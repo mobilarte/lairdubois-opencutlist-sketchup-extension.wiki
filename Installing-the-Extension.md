@@ -1,4 +1,4 @@
-The easiest way to install the **signed extension** is by downloading it from the extension page [L'Air du Bois](https://extensions.sketchup.com/en/content/lair-du-bois-sketchup-toolbox-0) at the Extension Warehouse.
+The easiest way to install the **signed extension** is by downloading it from the extension page [L'Air du Bois](https://extensions.sketchup.com/en/content/lair-du-bois-sketchup-toolbox-0) at the Extension Warehouse. The latest unsigned version is available here [ladb_opencutlist.rbz](https://github.com/lairdubois/lairdubois-opencutlist-sketchup-extension/tree/master/dist/ladb_opencutlist.rbz).
 
 A development version may also be available at the github repository: [ladb_opencutlist-dev.rbz](https://github.com/lairdubois/lairdubois-opencutlist-sketchup-extension/tree/master/dist/ladb_opencutlist-dev.rbz). Please read the [Changelog](https://github.com/lairdubois/lairdubois-opencutlist-sketchup-extension/blob/master/CHANGELOG.md) before installing this version.
 
@@ -25,6 +25,10 @@ With version 1.9 a new self-updater was introduced which updates directly from t
 
 ## Changing the Interface Language
 
-The language of **OCL** is independent of the installed version of SketchUp. You may select among English, French, German and Russian by clicking on *Preferences* (lower right corner of the maximized **OCL** window). You must close and reopen the **OCL** window for this change to be applied.
+The language of **OCL** is independent of the installed version of SketchUp. You may select among English, French, German and Russian by clicking on *Preferences* (lower right corner of the maximized **OCL** window). You must close and reopen **OCL** window for this change to be applied.
 
 <img src="https://github.com/lairdubois/lairdubois-opencutlist-sketchup-extension/wiki/images/preferences.png" alt="Preferences Menu" width="350px">
+
+## Questions and Reporting Bugs
+
+If you find bugs, consult [Issues](https://github.com/lairdubois/lairdubois-opencutlist-sketchup-extension/issues) first. Open an issue if updating to the latest version does not help.
