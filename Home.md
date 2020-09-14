@@ -21,6 +21,8 @@ There are a number of great videos on youtube about using **OCL** for woodworkin
 - [Heiko Reich, VLOG \#30 - Stücklisten und Zuschnittpläne in SketchUp erstellen](https://www.youtube.com/watch?v=dLoiFJI9LGQ)
 - [Firebird Interiors, Cutlists made easy! (Sketchup For Fitted Furniture Makers Part 6)](https://www.youtube.com/watch?v=wswN3mEtsCI)
 - [Jarek Ostaszewksi, SU11. SketchUp: automatyczna lista elementów i formatek do pocięcia (BOM)](https://www.youtube.com/watch?v=VpPKP2xRbB4)
+- [Guillermo Digital Artist, Plugin para despiece en SketchUp OpenCutList gratis en español](https://www.youtube.com/watch?v=CLakxzqhbSo)
+- [Marceneria Provençal, Projetos e planos de corte com OpenCutList no SketchUp](https://www.youtube.com/watch?v=4eUKo0Shp4g)
 
 For the users willing and able to read french a good entry point is [Blog L'Air du Bois](https://www.lairdubois.fr/blog/?q=opencutlist%20@sort-recent:desc)
 and [L'Air du Bois on Youtube](https://www.youtube.com/c/LairduboisFr/videos).
