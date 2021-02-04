@@ -1,4 +1,4 @@
-The easiest way to install the **signed extension** is by downloading it from the extension page [L'Air du Bois](https://extensions.sketchup.com/en/content/lair-du-bois-sketchup-toolbox-0) at the Extension Warehouse. The latest unsigned version is available here [ladb_opencutlist.rbz](https://github.com/lairdubois/lairdubois-opencutlist-sketchup-extension/tree/master/dist/ladb_opencutlist.rbz).
+The easiest way to install the **signed extension** is by downloading it from the extension page [L'Air du Bois](https://extensions.sketchup.com/en/content/lair-du-bois-sketchup-toolbox-0) at the Extension Warehouse. This file is also available here [ladb_opencutlist.rbz](https://github.com/lairdubois/lairdubois-opencutlist-sketchup-extension/tree/master/dist/ladb_opencutlist.rbz).
 
 A development version may also be available at the github repository: [ladb_opencutlist-dev.rbz](https://github.com/lairdubois/lairdubois-opencutlist-sketchup-extension/tree/master/dist/ladb_opencutlist-dev.rbz). Please read the [Changelog](https://github.com/lairdubois/lairdubois-opencutlist-sketchup-extension/blob/master/CHANGELOG.md) before installing this version.
 
@@ -15,17 +15,29 @@ The minimized window of the extension shows four buttons:
 
 <img src="https://github.com/lairdubois/lairdubois-opencutlist-sketchup-extension/wiki/images/menu.png" alt="Minimized Menu" width="150px">
 
-When maximized, the toolbar adds a button **More** with various links to documents, plans, the self-updater and a link to OpenCollective.
+When maximized, the toolbar adds a button **More** with more links.
 
-## Updating
+<img src="https://github.com/lairdubois/lairdubois-opencutlist-sketchup-extension/wiki/images/more_menu.png" alt="Self-Updater" width="550px">
 
-With version 1.9 a new self-updater was introduced which updates directly from the github repository. However if you require a signed extension, you must update via the Extension Warehouse.
+### News
 
-<img src="https://github.com/lairdubois/lairdubois-opencutlist-sketchup-extension/wiki/images/selfupdater.png" alt="Self-Updater" width="550px">
+We try to keep you updated!
+
+### Forum on OpenCollective
+
+The **Forum** takes you to the OpenCollective Forum where you can post questions and participate in discussions.
+
+### Updating
+
+With version 1.9 a new self-updater was introduced which updates directly from the github repository. This version is identical to the version hosted on the Extension Warehouse, it is signed by Trimble.
+
+### Sponsor
+
+We very much appreciate your financial support on [OpenCollective](https://opencollective.com/lairdubois-opencutlist-sketchup-extension). Even small contributions help us to take the time to make OpenCutList a better tool for your workshop.
 
 ## Changing the Interface Language
 
-The language of **OCL** is independent of the installed version of SketchUp. You may select among English, French, German and Russian by clicking on *Preferences* (lower right corner of the maximized **OCL** window). You must close and reopen **OCL** window for this change to be applied.
+The language of **OCL** is independent of the installed version of SketchUp. You may select among English, French, German, Russian, Spanish and Portuguese by clicking on *Preferences* (lower right corner of the maximized **OCL** window). You must close and reopen **OCL** window for this change to be applied.
 
 <img src="https://github.com/lairdubois/lairdubois-opencutlist-sketchup-extension/wiki/images/preferences.png" alt="Preferences Menu" width="350px">
 
