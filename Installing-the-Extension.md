@@ -7,32 +7,32 @@ A development version may be available at the github repository: [ladb_opencutli
 
 After the installation, **OpenCutList** is accessible via the menu `Extensions -> OpenCutList` or as an icon on the toolbar.
 
-<img src="https://github.com/mobilarte/lairdubois-opencutlist-sketchup-extension/wiki/images/toolbar.png" alt="Toolbar" width="550px">
+<img src="https://github.com/mobilarte/lairdubois-opencutlist-sketchup-extension/wiki/images/toolbar.png" alt="Toolbar" width="650px">
 
-The minimized window of the extension shows four buttons:
+The minimized window of **OCL** shows four buttons:
 
 * **Maximize**: to show/hide the result window.
 * **Materials**: to configure materials. This is an interface to the native SketchUp material. If you have already configured some material in SketchUp, it will show up here. If you add material here, it will also show up in the Material Inspector of SketchUp.
-* **Parts List**: to compute the Parts List of a selection of components or of all components in the current scene.
+* **Parts**: to compute the Parts List of a selection of components or of all components in the current scene.
 * **Import**: to import parts defined as rectangular boxes from a CSV file.
 
-<img src="https://github.com/mobilarte/lairdubois-opencutlist-sketchup-extension/wiki/images/menu.png" alt="Minimized Menu" width="150px">
+<img src="https://github.com/mobilarte/lairdubois-opencutlist-sketchup-extension/wiki/images/menu.png" alt="Minimized Menu" width="200px">
 
 When maximized, the toolbar adds a button **More** with additional links.
 
-<img src="https://github.com/mobilarte/lairdubois-opencutlist-sketchup-extension/wiki/images/more_menu.png" alt="More Menu" width="550px">
+<img src="https://github.com/mobilarte/lairdubois-opencutlist-sketchup-extension/wiki/images/more_menu.png" alt="More Menu" width="650px">
 
-* **News**: we try to keep you updated! Access the latest news and archived ones under **News**.
+* **News**: we try to keep you updated! Access the latest news and archived ones.
 * **Forum**: a discussion forum on OpenCollective where you can post questions and participate in discussions.
-* **Update**: starting with version 1.9 a self-updater was introduced, which updates directly from the github repository. This version is identical to the version hosted on the Extension Warehouse, it is signed by Trimble. After an upgrade, you **must restart SketchUp** for the new version of the extension to be loaded.
+* **Update**: starting with version 1.9 a self-updater was introduced, which updates directly from the github repository. This version is identical to the version hosted on the Extension Warehouse, it is signed by Trimble. After an upgrade, you **must restart SketchUp** for the new version of **OCL** to be loaded.
 * **Sponsor**: we very much appreciate your financial support on [OpenCollective](https://opencollective.com/lairdubois-opencutlist-sketchup-extension). Even small contributions help us to take the time to make OpenCutList a better tool for your workshop.
 
 ## Changing the Interface Language
 
 The language of **OCL** is independent of the installed version of SketchUp. You may select among English, French, German, Italian, Russian, Spanish, Portuguese, Czech and Polish by clicking on *Preferences* (lower right corner of the maximized **OCL** window). You must close and reopen **OCL** window for this change to be applied.
 
-<img src="https://github.com/mobilarte/lairdubois-opencutlist-sketchup-extension/wiki/images/preferences.png" alt="Preferences Menu" width="350px">
+<img src="https://github.com/mobilarte/lairdubois-opencutlist-sketchup-extension/wiki/images/preferences.png" alt="Preferences Menu" width="450px">
 
-## Questions and Reporting Bugs
+## Questions and Bugs
 
 If you find bugs, consult [Issues on github](https://github.com/lairdubois/lairdubois-opencutlist-sketchup-extension/issues) first. Open an issue if updating to the latest version does not solve your problem.
