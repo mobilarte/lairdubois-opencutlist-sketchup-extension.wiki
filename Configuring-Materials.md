@@ -1,20 +1,31 @@
 # Applying Material
 
-To distinguish between different woods and forms of material (solid wood, sheet good and dimensional), material must be applied to the components. There is no need to add texture to the material, a plain color (even white) is sufficient.
+To distinguish between different woods and types of material (**Solid Wood**, **Sheet Good** and **Dimensional**), material must be applied to the component. There is no need to add texture to the material, a plain color (even white) is sufficient.
+
+# OpenCutList Material
+
+OpenCutList material is just SketchUp material with some attributes added to it. OpenCutList defines the following types of material:
+
+1. **Solid Wood**, this is rough lumber, usually available in selected thicknesses, but not in standardized lengths or widths. Because it may have defects (knots, cracks, color), the woodworker must carefully select the parts.
+2. **Sheet Good**, this is lumber sold in sheets (like MDF, Plywood, ...) that is not meant to be planed, just cut. It is a homogeneous material where grain direction (Plywood) may be important or not (MDF).
+3. **Dimensional**, this is lumber sold in standardized cross sections and standardized lengths that we just cut to length. Think of this as carpentry/construction lumber. If we were to use this wood for cheap furniture, we would make it **Solid Wood** since we would probably rip and/or plane it first.
+4. **Fitting**, this is an accessory like a hinge or a drawer pull.
 
 You can apply material to a component definition, by opening the component and applying material to all of its faces, or by just by applying material to the selected instance. In the latter case, components with the same definition may have different material applied to them.
 
-This step is done in Sketchup, not in the extension:
+This step is done in SketchUp, not in the extension:
 
-<img src="https://github.com/mobilarte/lairdubois-opencutlist-sketchup-extension/blob/wiki-docs/docs/img/img_5.png" alt="Applying Material" width="350">
+<img src="https://github.com/mobilarte/lairdubois-opencutlist-sketchup-extension/wiki/images/more_menu.pngimg_5.png" alt="Applying Material" width="350">
 
 # Configuring Material
 
 The material will thereafter appear in the **Materials** tab of the extension with a question mark to remind you that it has not yet been configured. Click on the corresponding material tile to open a window with configuration options.
 
-**Warning**: if you remove the material from this tab, it will also be removed in Sketchup!
+**Warning**: if you remove the material from this tab, it will also be removed in SketchUp!
 
 <img src="https://github.com/mobilarte/lairdubois-opencutlist-sketchup-extension/blob/wiki-docs/docs/img/img_6.png" alt="Undefined Material" width="650">
+
+Material can be applied to multiple parts by selecting them in the *Parts List* and configuring the common attributes.
 
 Oversizes are available for length, width and thickness. These parameters can be adjusted to best fit your needs or working habits. As material usually comes in selected thicknesses, you may adjust the fourth parameter. Remember that this is an actual thickness, **NOT** a nominal thickness. For example, 2x4 dimensional lumber is 1 1/2 x 2 1/2, 27mm thick rough-sawn may be a little thinner after drying.
 

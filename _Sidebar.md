@@ -7,3 +7,5 @@
 * [[Configuring Materials]]
 * [[The Parts List]]
 * [[Cutting Diagrams]]
+* [[Printing Labels]]
+* [[Generating Reports]]

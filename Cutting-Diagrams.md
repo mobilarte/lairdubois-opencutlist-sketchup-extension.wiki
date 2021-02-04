@@ -1,1 +1,1 @@
-The generation of cutting diagrams is possible for material groups of type **sheet good**.
+The generation of cutting diagrams is possible for material groups of type **Sheet Good** and **Dimensional**.
