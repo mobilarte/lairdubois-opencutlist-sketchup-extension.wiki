@@ -14,7 +14,7 @@ This extension was written for use in woodworking, but may be suited for other p
 
 ## For the Impatient
 
-The [Readme](https://github.com/lairdubois/lairdubois-opencutlist-sketchup-extension) on our github page lists a few videos about OpenCutList. A [FAQ](https://github.com/lairdubois/lairdubois-opencutlist-sketchup-extension/blob/master/docs/02-faq.md) tries to answer some common problems you may encounter.
+The [Readme](https://github.com/lairdubois/lairdubois-opencutlist-sketchup-extension) on our github page lists a few videos about OpenCutList. A [FAQ](https://github.com/lairdubois/lairdubois-opencutlist-sketchup-extension/blob/master/docs/02-faq.md) tries to answer common problems you may encounter. Please visit these two documents before asking questions.
 
-For the users willing and able to read french a good entry point is [Blog L'Air du Bois](https://www.lairdubois.fr/blog/?q=opencutlist%20@sort-recent:desc)
+For the users willing and able to read french a good entry point is the [Blog L'Air du Bois](https://www.lairdubois.fr/blog/?q=opencutlist%20@sort-recent:desc)
 and [L'Air du Bois on Youtube](https://www.youtube.com/c/LairduboisFr/videos).
