@@ -10,9 +10,9 @@ If the axes do not match your intention, **OCL** may not be able to interpret th
 
 The entity info shows the *Instance* and *Definition* identifiers for this component.
 
-<img src="https://github.com/mobilarte/lairdubois-opencutlist-sketchup-extension/wiki/images/square_info.png" alt="Square Info" width="550px">
+<img src="https://github.com/mobilarte/lairdubois-opencutlist-sketchup-extension/wiki/images/square_info.png" alt="Square Info" width="650px">
 
-If you select **Parts** from the **OCL** menu, then **Generate** a warning will be displayed, telling you that no material was defined for this part.
+First select **Parts** from the **OCL** menu, then **Generate**. A warning will be displayed, indicating that no material was defined for this part.
 
 <img src="https://github.com/mobilarte/lairdubois-opencutlist-sketchup-extension/wiki/images/square_no_mat.png" alt="No Material" width="550px">
 
@@ -22,7 +22,11 @@ If you select **Parts** from the **OCL** menu, then **Generate** a warning will 
 
 Under **Materials**, select **New Material**
 
-<img src="https://github.com/mobilarte/lairdubois-opencutlist-sketchup-extension/wiki/images/new_material.png" alt="New Material" width="350px">
+<img src="https://github.com/mobilarte/lairdubois-opencutlist-sketchup-extension/wiki/images/create_material.png" alt="Create Material" width="400px">
+
+For this example, we will select the type **Sheet Good**
+
+<img src="https://github.com/mobilarte/lairdubois-opencutlist-sketchup-extension/wiki/images/new_material.png" alt="New Material" width="400px">
 
 Sized to be entered are **real** sizes **NOT** nominal sizes. Therefore a MDF 24" x 48" (or 2' x 4') as sold by your local store may only be 23.75" x 47.75".
 
