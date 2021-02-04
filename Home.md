@@ -1,6 +1,6 @@
 # OpenCutList
 
-This document explains how to use the SketchUp extension **OpenCutList** (or OCL) for best and most efficient results.
+This document explains how to use the SketchUp extension **OpenCutList** (or OCL). It is intentionally kept very small to make it easier to translate.
 
 Disclaimer: This is currently work in progress and may change frequently (as of 20210204). A translation to French and German may be provided at a later date.
 
